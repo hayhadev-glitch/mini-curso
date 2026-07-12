@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Cyber Academy — Enciclopédia interativa de informática: do zero absoluto à Inteligência Artificial. 7 módulos completos, código com syntax highlight e didática premiada." />
+<title>Cyber Academy — Do Zero à Inteligência Artificial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Barra de progresso de leitura -->
+<div id="reading-progress" aria-hidden="true"></div>
+
+<!-- Botão hambúrguer mobile -->
+<button id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+
+<!-- Overlay mobile -->
+<div id="sidebar-overlay" aria-hidden="true"></div>
+
+<!-- ============ SIDEBAR ============ -->
+<aside id="sidebar" aria-label="Navegação de módulos">
+  <div class="brand">
+    <div class="brand-logo">⚡</div>
+    <div>
+      <h1 class="brand-name">Cyber<span>Academy</span></h1>
+      <p class="brand-tag">Do Zero à IA</p>
+    </div>
+  </div>
+
+  <nav class="nav-tree">
+    <a href="#inicio" class="nav-top">🏠 Início</a>
+
+    <details open>
+      <summary>📘 Módulo 1 — Alfabetização Digital</summary>
+      <a href="#m1-hardware">Anatomia do Computador</a>
+      <a href="#m1-so">Sistemas Operacionais</a>
+      <a href="#m1-numeracao">Sistemas de Numeração</a>
+      <a href="#m1-redes">Redes e Internet</a>
+      <a href="#m1-seguranca">Segurança Digital</a>
+    </details>
+
+    <details>
+      <summary>💼 Módulo 2 — Produtividade</summary>
+      <a href="#m2-atalhos">Atalhos Universais</a>
+      <a href="#m2-arquivos">Gerenciamento de Arquivos</a>
+      <a href="#m2-office">Office / Google Workspace</a>
+    </details>
+
+    <details>
+      <summary>🧠 Módulo 3 — Lógica de Programação</summary>
+      <a href="#m3-algoritmo">Algoritmos</a>
+      <a href="#m3-fluxo">Fluxogramas e Pseudocódigo</a>
+      <a href="#m3-variaveis">Variáveis e Tipos</a>
+      <a href="#m3-operadores">Operadores</a>
+      <a href="#m3-controle">Estruturas de Controle</a>
+      <a href="#m3-loops">Laços de Repetição</a>
+      <a href="#m3-estruturas">Estruturas de Dados</a>
+    </details>
+
+    <details>
+      <summary>🧪 Módulo 4 — Linguagens</summary>
+      <a href="#lang-html">HTML5</a>
+      <a href="#lang-css">CSS3</a>
+      <a href="#lang-js">JavaScript</a>
+      <a href="#lang-python">Python</a>
+      <a href="#lang-c">C / C++</a>
+      <a href="#lang-cs">C# (.NET)</a>
+      <a href="#lang-java">Java</a>
+      <a href="#lang-php">PHP</a>
+      <a href="#lang-sql">SQL</a>
+      <a href="#lang-outras">Panorama de Outras</a>
+    </details>
+
+    <details>
+      <summary>🌐 Módulo 5 — Full-Stack</summary>
+      <a href="#m5-front">Front-End Moderno</a>
+      <a href="#m5-back">Back-End Profundo</a>
+      <a href="#m5-db">Bancos de Dados</a>
+      <a href="#m5-git">Git e GitHub</a>
+    </details>
+
+    <details>
+      <summary>☁️ Módulo 6 — Cloud & DevOps</summary>
+      <a href="#m6-arq">Arquitetura de Sistemas</a>
+      <a href="#m6-linux">Terminal Linux</a>
+      <a href="#m6-cloud">Cloud Computing</a>
+      <a href="#m6-docker">Docker e CI/CD</a>
+    </details>
+
+    <details>
+      <summary>🤖 Módulo 7 — IA, Cyber & Carreira</summary>
+      <a href="#m7-ia">Inteligência Artificial</a>
+      <a href="#m7-cyber">Cybersecurity Ética</a>
+      <a href="#m7-carreira">Carreira em TI</a>
+    </details>
+  </nav>
+
+  <div class="sidebar-foot">
+    <p>© Cyber Academy</p>
+    <p class="mini">v1.0 — Edição Definitiva</p>
+  </div>
+</aside>
+
+<!-- ============ CONTEÚDO ============ -->
+<main id="content">
+
+<!-- HERO -->
+<section id="inicio" class="hero reveal">
+  <div class="hero-grid"></div>
+  <div class="hero-inner">
+    <span class="badge">🚀 Enciclopédia Interativa · Edição Definitiva</span>
+    <h1 class="hero-title">
+      Do <span class="grad">Zero Absoluto</span> à<br />
+      <span class="grad2">Inteligência Artificial</span>.
+    </h1>
+    <p class="hero-sub">
+      Um portal monumental com 7 módulos, 50+ tópicos, dezenas de linguagens de programação e uma didática construída para transformar qualquer leigo em um profissional de tecnologia.
+    </p>
+    <div class="hero-cta">
+      <a href="#m1-hardware" class="btn btn-primary">Começar do Zero →</a>
+      <a href="#lang-python" class="btn btn-ghost">Ir para Python</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>7</strong><span>Módulos</span></div>
+      <div><strong>50+</strong><span>Tópicos</span></div>
+      <div><strong>10</strong><span>Linguagens</span></div>
+      <div><strong>∞</strong><span>Conhecimento</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== MÓDULO 1 ==================== -->
+<section class="module reveal">
+  <div class="module-head">
+    <span class="module-num">Módulo 01</span>
+    <h2>Alfabetização Digital</h2>
+    <p>Nível: Absoluto Zero. Aqui você aprende o que é um computador por dentro, como ele pensa em 0 e 1, e como a internet realmente chega até a sua casa.</p>
+  </div>
+
+  <article id="m1-hardware" class="topic reveal">
+    <h3>1.1 · Anatomia de um Computador</h3>
+    <p>Um computador é uma máquina que transforma <b>entrada</b> em <b>saída</b> através de <b>processamento</b>. Vamos abrir a tampa e conhecer cada peça:</p>
+
+    <div class="cards">
+      <div class="card"><h4>CPU</h4><p>Unidade Central de Processamento. Contém a <b>ULA</b> (Unidade Lógica e Aritmética), que faz somas e comparações bilhões de vezes por segundo, e a <b>UC</b> (Unidade de Controle), que orquestra tudo.</p></div>
+      <div class="card"><h4>GPU</h4><p>Processador gráfico. Enquanto a CPU tem poucos núcleos muito potentes, a GPU tem <b>milhares</b> de núcleos pequenos — ideal para gráficos 3D e treino de redes neurais.</p></div>
+      <div class="card"><h4>Memória RAM</h4><p><b>Volátil</b>: perde os dados ao desligar. É a mesa de trabalho da CPU. Quanto maior, mais programas você roda simultaneamente sem travar.</p></div>
+      <div class="card"><h4>ROM / BIOS / UEFI</h4><p>Memória <b>somente-leitura</b> com o firmware que inicializa o hardware antes do Sistema Operacional carregar. UEFI é a versão moderna da BIOS.</p></div>
+      <div class="card"><h4>HDD vs SSD</h4><p><b>HDD</b>: pratos magnéticos que giram — barato e lento. <b>SSD</b>: chips NAND Flash sem partes móveis — até 20x mais rápido, silencioso e resistente.</p></div>
+      <div class="card"><h4>Placa-mãe</h4><p>A "espinha dorsal". Conecta tudo via barramentos: <b>PCI-Express</b> (GPU e SSDs NVMe), <b>SATA</b> (HDDs), <b>DDR</b> (RAM), <b>USB</b> (periféricos).</p></div>
+    </div>
+  </article>
+
+  <article id="m1-so" class="topic reveal">
+    <h3>1.2 · Sistemas Operacionais</h3>
+    <p>Um Sistema Operacional (SO) é o software que <b>gerencia todos os recursos</b> do hardware e serve como intermediário entre você e a máquina. Sem SO, um computador é um pedaço de metal inerte.</p>
+
+    <table class="pretty">
+      <thead><tr><th>Sistema</th><th>Kernel</th><th>Filosofia</th><th>Público</th></tr></thead>
+      <tbody>
+        <tr><td>Windows 11</td><td>NT Kernel</td><td>Compatibilidade máxima, GUI polida</td><td>Usuário comum, corporativo, gamer</td></tr>
+        <tr><td>macOS</td><td>Darwin (base Unix)</td><td>Integração hardware+software</td><td>Criativos, desenvolvedores premium</td></tr>
+        <tr><td>Ubuntu / Mint</td><td>Linux</td><td>Software livre, estabilidade</td><td>Iniciantes em Linux, servidores</td></tr>
+        <tr><td>Arch Linux</td><td>Linux</td><td>Minimalismo e controle total</td><td>Usuário avançado</td></tr>
+        <tr><td>Android</td><td>Linux modificado</td><td>Aberto, dominante no mobile</td><td>Smartphones globais</td></tr>
+        <tr><td>iOS</td><td>Darwin (XNU)</td><td>Fechado, seguro, curado</td><td>iPhones / iPads</td></tr>
+      </tbody>
+    </table>
+
+    <h4>Passo a passo para instalar um SO (exemplo Ubuntu)</h4>
+    <ol class="steps">
+      <li>Baixe a ISO oficial em <code>ubuntu.com/download</code>.</li>
+      <li>Grave em um pendrive de ≥ 8 GB usando <b>Rufus</b> (Windows) ou <b>Balena Etcher</b>.</li>
+      <li>Reinicie o computador e entre na BIOS/UEFI (geralmente F2, F10, F12 ou DEL).</li>
+      <li>Coloque o pendrive como <b>primeiro dispositivo de boot</b>.</li>
+      <li>Escolha "Install Ubuntu", particione o disco (ou apague tudo) e siga o assistente.</li>
+      <li>Crie usuário, senha e reinicie removendo o pendrive.</li>
+    </ol>
+  </article>
+
+  <article id="m1-numeracao" class="topic reveal">
+    <h3>1.3 · Sistemas de Numeração — A matemática do computador</h3>
+    <p>O computador é feito de <b>transistores</b>: chaves microscópicas que só têm dois estados — <b>ligado (1)</b> ou <b>desligado (0)</b>. É por isso que tudo, internamente, é <b>binário</b>.</p>
+
+    <div class="cards">
+      <div class="card"><h4>Binário (base 2)</h4><p>Apenas 0 e 1. <code>1011₂ = 11₁₀</code></p></div>
+      <div class="card"><h4>Decimal (base 10)</h4><p>0 a 9. Sistema humano do dia a dia.</p></div>
+      <div class="card"><h4>Hexadecimal (base 16)</h4><p>0-9 + A-F. Usado em cores CSS (<code>#FF00AA</code>) e endereços de memória.</p></div>
+    </div>
+
+    <h4>Convertendo 1101₂ para decimal</h4>
+<pre><code class="lang-bash">1 × 2³ + 1 × 2² + 0 × 2¹ + 1 × 2⁰
+= 8 + 4 + 0 + 1
+= 13₁₀</code></pre>
+
+    <p>Texto vira número através da <b>tabela ASCII</b> (128 caracteres) ou <b>Unicode UTF-8</b> (mais de 1 milhão, incluindo emojis 🎉 e ideogramas 漢).</p>
+  </article>
+
+  <article id="m1-redes" class="topic reveal">
+    <h3>1.4 · Redes e Internet</h3>
+    <p>A internet é <b>física</b>: cabos de <b>fibra óptica submarinos</b> ligam continentes transportando luz. Seu <b>provedor de acesso (ISP)</b> conecta sua casa a essa espinha dorsal global.</p>
+
+    <div class="cards">
+      <div class="card"><h4>IP</h4><p><b>IPv4</b>: 4 bytes (ex.: 192.168.0.1). <b>IPv6</b>: 128 bits — resolve a escassez de endereços.</p></div>
+      <div class="card"><h4>DNS</h4><p>A "agenda telefônica" da internet: traduz <code>google.com</code> para <code>142.250.190.14</code>.</p></div>
+      <div class="card"><h4>Máscara de sub-rede</h4><p>Define quais bits são "rede" e quais são "host" (ex.: <code>255.255.255.0</code>).</p></div>
+      <div class="card"><h4>Roteador vs Switch</h4><p><b>Switch</b>: liga dispositivos da mesma rede. <b>Roteador</b>: liga redes diferentes (sua casa à internet).</p></div>
+      <div class="card"><h4>Wi-Fi (802.11)</h4><p>Padrões: a/b/g/n/ac/ax (Wi-Fi 6/7). Usa rádio nas faixas 2.4, 5 e 6 GHz.</p></div>
+      <div class="card"><h4>Ethernet vs 5G</h4><p>Ethernet: cabo, latência baixíssima. 5G: rede celular de nova geração com até 10 Gbps teóricos.</p></div>
+    </div>
+  </article>
+
+  <article id="m1-seguranca" class="topic reveal">
+    <h3>1.5 · Segurança Digital Essencial</h3>
+    <p>A maior vulnerabilidade de qualquer sistema é o <b>humano</b>. Estas são as ameaças e defesas fundamentais:</p>
+
+    <table class="pretty">
+      <thead><tr><th>Ameaça</th><th>Como funciona</th><th>Defesa</th></tr></thead>
+      <tbody>
+        <tr><td>Phishing</td><td>E-mail/SMS falso pedindo dados</td><td>Verifique o remetente e a URL</td></tr>
+        <tr><td>Engenharia Social</td><td>Manipulação psicológica</td><td>Desconfie de urgência</td></tr>
+        <tr><td>Vírus / Malware</td><td>Código malicioso</td><td>Antivírus + updates</td></tr>
+        <tr><td>Ransomware</td><td>Criptografa seus arquivos e cobra resgate</td><td>Backups offline (regra 3-2-1)</td></tr>
+        <tr><td>Spyware</td><td>Espiona sua atividade</td><td>Anti-spyware + revisar permissões</td></tr>
+      </tbody>
+    </table>
+
+    <p><b>Senha forte</b>: ≥ 16 caracteres, maiúsculas + minúsculas + números + símbolos → alta <i>entropia</i>. Use um <b>gerenciador de senhas</b> (Bitwarden, 1Password) e ative <b>2FA (TOTP)</b> com apps como Authy ou Google Authenticator.</p>
+  </article>
+</section>
+
+<!-- ==================== MÓDULO 2 ==================== -->
+<section class="module reveal">
+  <div class="module-head">
+    <span class="module-num">Módulo 02</span>
+    <h2>Produtividade e Informática Profissional</h2>
+    <p>Domine o ambiente de trabalho digital: atalhos, arquivos e o pacote de escritório usado pelo mundo inteiro.</p>
+  </div>
+
+  <article id="m2-atalhos" class="topic reveal">
+    <h3>2.1 · Atalhos Universais</h3>
+    <table class="pretty">
+      <thead><tr><th>Ação</th><th>Windows / Linux</th><th>macOS</th></tr></thead>
+      <tbody>
+        <tr><td>Copiar</td><td>Ctrl + C</td><td>⌘ + C</td></tr>
+        <tr><td>Colar</td><td>Ctrl + V</td><td>⌘ + V</td></tr>
+        <tr><td>Recortar</td><td>Ctrl + X</td><td>⌘ + X</td></tr>
+        <tr><td>Desfazer / Refazer</td><td>Ctrl + Z / Ctrl + Y</td><td>⌘ + Z / ⇧⌘ + Z</td></tr>
+        <tr><td>Alternar janelas</td><td>Alt + Tab</td><td>⌘ + Tab</td></tr>
+        <tr><td>Mostrar Desktop</td><td>Win + D</td><td>F11</td></tr>
+        <tr><td>Bloquear PC</td><td>Win + L</td><td>⌃⌘ + Q</td></tr>
+        <tr><td>Print da tela</td><td>Win + Shift + S</td><td>⌘ + Shift + 4</td></tr>
+        <tr><td>Fechar aba</td><td>Ctrl + W</td><td>⌘ + W</td></tr>
+        <tr><td>Reabrir aba</td><td>Ctrl + Shift + T</td><td>⌘ + Shift + T</td></tr>
+      </tbody>
+    </table>
+    <p><b>Touch Typing</b>: aprender a digitar sem olhar para o teclado triplica sua produtividade. Comece pela linha base <code>ASDF — JKLÇ</code>.</p>
+  </article>
+
+  <article id="m2-arquivos" class="topic reveal">
+    <h3>2.2 · Gerenciamento de Arquivos</h3>
+    <p>Os arquivos vivem em uma <b>árvore de diretórios</b>. Caminho <b>absoluto</b> começa na raiz (<code>C:\Users\Ana\doc.txt</code>); caminho <b>relativo</b> parte da pasta atual (<code>../imagens/foto.jpg</code>).</p>
+
+    <div class="cards">
+      <div class="card"><h4>Documentos</h4><p>.txt · .docx · .pdf · .odt · .rtf</p></div>
+      <div class="card"><h4>Planilhas</h4><p>.xlsx · .csv · .ods</p></div>
+      <div class="card"><h4>Mídia</h4><p>.mp3 · .mp4 · .png · .jpg · .webp · .svg</p></div>
+      <div class="card"><h4>Executáveis</h4><p>.exe (Win) · .app (Mac) · .apk (Android) · .deb (Debian)</p></div>
+      <div class="card"><h4>Compactados</h4><p>.zip · .rar · .7z · .tar.gz</p></div>
+      <div class="card"><h4>Código</h4><p>.html · .css · .js · .py · .java · .cpp</p></div>
+    </div>
+  </article>
+
+  <article id="m2-office" class="topic reveal">
+    <h3>2.3 · Pacote Office e Google Workspace</h3>
+
+    <h4>Word / Docs</h4>
+    <p>Aplique <b>estilos</b> (Título 1, Título 2, Corpo) para gerar <b>sumário automático</b>. Configure a página com margens ABNT (3 cm sup./esq., 2 cm inf./dir.), fonte Arial/Times 12, espaçamento 1,5.</p>
+
+    <h4>Excel / Sheets — Fórmulas essenciais</h4>
+<pre><code class="lang-sql">=SOMA(A1:A10)
+=MÉDIA(B1:B20)
+=SE(C1>=7; "Aprovado"; "Reprovado")
+=PROCV(valor; matriz; coluna; 0)   -- Busca vertical
+=ÍNDICE(A:A; CORRESP("João"; B:B; 0))   -- Busca robusta</code></pre>
+
+    <p><b>Tabelas Dinâmicas</b> agregam milhões de linhas em segundos. <b>Formatação condicional</b> pinta células por regra (ex.: vermelho se < 0).</p>
+
+    <h4>PowerPoint / Slides</h4>
+    <p>Design regido pelos 4 pilares: <b>Contraste, Alinhamento, Repetição e Proximidade</b>. Use transições <b>Morph</b> para animações cinematográficas entre slides.</p>
+  </article>
+</section>
+
+<!-- ==================== MÓDULO 3 ==================== -->
+<section class="module reveal">
+  <div class="module-head">
+    <span class="module-num">Módulo 03</span>
+    <h2>Pensamento Computacional e Lógica</h2>
+    <p>Antes de qualquer linguagem, você precisa aprender a <b>pensar como um programador</b>. Este módulo forja essa mentalidade.</p>
+  </div>
+
+  <article id="m3-algoritmo" class="topic reveal">
+    <h3>3.1 · O que é um Algoritmo?</h3>
+    <p>É uma <b>sequência finita e não ambígua de passos</b> para resolver um problema. Uma receita de bolo é um algoritmo. Um manual de montagem também. Programar é escrever algoritmos para uma máquina.</p>
+    <p><b>Decomposição</b>: quebre um problema grande em subproblemas menores. Ex.: "fazer um bolo" → separar ingredientes → misturar → assar → decorar.</p>
+  </article>
+
+  <article id="m3-fluxo" class="topic reveal">
+    <h3>3.2 · Fluxogramas e Pseudocódigo</h3>
+    <p>Ferramentas: <b>Visualg</b> e <b>Portugol Studio</b> permitem escrever algoritmos em português antes de aprender uma linguagem real.</p>
+    <div class="cards">
+      <div class="card"><h4>⬭ Oval</h4><p>Início / Fim</p></div>
+      <div class="card"><h4>▱ Paralelogramo</h4><p>Entrada / Saída</p></div>
+      <div class="card"><h4>▭ Retângulo</h4><p>Processo</p></div>
+      <div class="card"><h4>◇ Losango</h4><p>Decisão (SIM / NÃO)</p></div>
+    </div>
+<pre><code class="lang-python">algoritmo "MaiorDeIdade"
+var idade: inteiro
+inicio
+   escreva("Digite sua idade: ")
+   leia(idade)
+   se idade >= 18 entao
+      escreva("Maior de idade")
+   senao
+      escreva("Menor de idade")
+   fimse
+fimalgoritmo</code></pre>
+  </article>
+
+  <article id="m3-variaveis" class="topic reveal">
+    <h3>3.3 · Variáveis e Tipos de Dados</h3>
+    <p>Uma variável é uma <b>caixa nomeada na memória</b> que guarda um valor.</p>
+    <table class="pretty">
+      <thead><tr><th>Tipo</th><th>Exemplo</th><th>Uso</th></tr></thead>
+      <tbody>
+        <tr><td>String</td><td>"Olá mundo"</td><td>Texto</td></tr>
+        <tr><td>Integer (int)</td><td>42</td><td>Números inteiros</td></tr>
+        <tr><td>Float / Double</td><td>3.14</td><td>Números com decimais</td></tr>
+        <tr><td>Boolean</td><td>true / false</td><td>Verdadeiro ou falso</td></tr>
+        <tr><td>Char</td><td>'A'</td><td>Um único caractere</td></tr>
+      </tbody>
+    </table>
+    <p><b>Tipagem estática</b> (Java, C): o tipo é fixo. <b>Tipagem dinâmica</b> (Python, JS): o tipo pode mudar em tempo de execução.</p>
+  </article>
+
+  <article id="m3-operadores" class="topic reveal">
+    <h3>3.4 · Operadores</h3>
+    <p><b>Aritméticos</b>: <code>+ - * / %</code> · <b>Relacionais</b>: <code>== != &gt; &lt; &gt;= &lt;=</code> · <b>Lógicos</b>: <code>&& || !</code></p>
+    <table class="pretty">
+      <thead><tr><th>A</th><th>B</th><th>A && B</th><th>A || B</th><th>!A</th></tr></thead>
+      <tbody>
+        <tr><td>V</td><td>V</td><td>V</td><td>V</td><td>F</td></tr>
+        <tr><td>V</td><td>F</td><td>F</td><td>V</td><td>F</td></tr>
+        <tr><td>F</td><td>V</td><td>F</td><td>V</td><td>V</td></tr>
+        <tr><td>F</td><td>F</td><td>F</td><td>F</td><td>V</td></tr>
+      </tbody>
+    </table>
+  </article>
+
+  <article id="m3-controle" class="topic reveal">
+    <h3>3.5 · Estruturas de Controle</h3>
+<pre><code class="lang-js">// Condicional em JavaScript
+let nota = 8;
+if (nota >= 9) {
+  console.log("Excelente!");        // executa se nota >= 9
+} else if (nota >= 7) {
+  console.log("Aprovado");          // se 7 <= nota < 9
+} else {
+  console.log("Reprovado");         // caso contrário
+}
+
+// Switch — múltiplos caminhos
+switch (dia) {
+  case "seg": console.log("Segunda"); break;
+  case "ter": console.log("Terça");   break;
+  default:    console.log("Outro");
+}</code></pre>
+  </article>
+
+  <article id="m3-loops" class="topic reveal">
+    <h3>3.6 · Laços de Repetição</h3>
+<pre><code class="lang-js">// FOR — contador conhecido
+for (let i = 0; i < 5; i++) {   // i vai de 0 a 4
+  console.log("Volta nº " + i);
+}
+
+// WHILE — testa antes
+let x = 0;
+while (x < 3) {                 // enquanto x for menor que 3
+  console.log(x);
+  x++;                          // NUNCA esqueça de incrementar!
+}
+
+// DO...WHILE — executa ao menos 1 vez
+let y = 10;
+do {
+  console.log(y);
+} while (y < 3);                // condição no final</code></pre>
+    <p>⚠️ <b>Loop infinito</b>: acontece quando a condição de saída nunca se torna falsa. Trava o programa.</p>
+  </article>
+
+  <article id="m3-estruturas" class="topic reveal">
+    <h3>3.7 · Estruturas de Dados</h3>
+    <div class="cards">
+      <div class="card"><h4>Array (Vetor)</h4><p>Lista ordenada de tamanho fixo. <code>[10, 20, 30]</code></p></div>
+      <div class="card"><h4>Matriz</h4><p>Array de arrays — grade 2D. <code>[[1,2],[3,4]]</code></p></div>
+      <div class="card"><h4>Lista</h4><p>Dinâmica: cresce e diminui.</p></div>
+      <div class="card"><h4>Pilha (LIFO)</h4><p><b>Last In, First Out</b>. Como pratos empilhados.</p></div>
+      <div class="card"><h4>Fila (FIFO)</h4><p><b>First In, First Out</b>. Como fila do banco.</p></div>
+      <div class="card"><h4>Dicionário / Hash Map</h4><p>Pares chave→valor. <code>{"nome":"Ana"}</code></p></div>
+    </div>
+  </article>
+</section>
+
+<!-- ==================== MÓDULO 4 — LINGUAGENS ==================== -->
+<section class="module reveal">
+  <div class="module-head">
+    <span class="module-num">Módulo 04</span>
+    <h2>O Laboratório de Linguagens</h2>
+    <p>Cada linguagem tem uma alma, um propósito e um lugar no mercado. Aqui você conhece as 10 mais importantes.</p>
+  </div>
+
+  <article id="lang-html" class="topic lang-card reveal">
+    <div class="lang-head"><h3>HTML5</h3><span class="chip easy">Iniciante</span><span class="chip">Web · Estrutura</span></div>
+    <p><b>Paradigma:</b> Linguagem de marcação (não é programação). <b>Uso:</b> estrutura de todas as páginas web.</p>
+<pre><code class="lang-html">&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-BR"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8" /&gt;
+  &lt;title&gt;Olá Mundo&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;&lt;h1&gt;Bem-vindo&lt;/h1&gt;&lt;/header&gt;
+  &lt;main&gt;
+    &lt;article&gt;&lt;p&gt;Meu primeiro site!&lt;/p&gt;&lt;/article&gt;
+  &lt;/main&gt;
+  &lt;footer&gt;&lt;small&gt;© 2026&lt;/small&gt;&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+    <p>Tags semânticas (<code>header</code>, <code>main</code>, <code>article</code>, <code>footer</code>) melhoram <b>acessibilidade (ARIA)</b> e <b>SEO</b>.</p>
+  </article>
+
+  <article id="lang-css" class="topic lang-card reveal">
+    <div class="lang-head"><h3>CSS3</h3><span class="chip easy">Iniciante</span><span class="chip">Web · Estilo</span></div>
+<pre><code class="lang-css">/* Variáveis, Flexbox e animação */
+:root { --brand: #00e5ff; }
+
+.botao {
+  background: var(--brand);
+  color: #001018;
+  padding: 12px 24px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  transition: transform .3s ease;
+}
+.botao:hover { transform: translateY(-3px) scale(1.05); }
+
+@keyframes flutuar {
+  0%,100% { transform: translateY(0); }
+  50%     { transform: translateY(-8px); }
+}
+.logo { animation: flutuar 3s ease-in-out infinite; }
+
+@media (max-width: 768px) {
+  .botao { width: 100%; }   /* Mobile-first responsivo */
+}</code></pre>
+    <p>Domine <b>Box Model, Flexbox, Grid, Media Queries e @keyframes</b> e você domina qualquer layout web.</p>
+  </article>
+
+  <article id="lang-js" class="topic lang-card reveal">
+    <div class="lang-head"><h3>JavaScript</h3><span class="chip medium">Intermediário</span><span class="chip">Web · Navegador</span></div>
+    <p><b>Paradigma:</b> multiparadigma (funcional + OO + eventos). Roda em qualquer navegador e também no servidor (Node.js).</p>
+<pre><code class="lang-js">// TO-DO LIST minimalista
+const input  = document.querySelector('#novo');
+const lista  = document.querySelector('#tarefas');
+
+document.querySelector('#add').addEventListener('click', () =&gt; {
+  const texto = input.value.trim();
+  if (!texto) return;                        // não adiciona vazio
+  const li = document.createElement('li');
+  li.textContent = texto;
+  li.addEventListener('click', () =&gt; li.remove()); // clique remove
+  lista.appendChild(li);
+  input.value = '';
+});
+
+// Assíncrono moderno
+async function buscarUsuarios() {
+  const res  = await fetch('https://api.github.com/users');
+  const data = await res.json();
+  console.table(data);
+}
+buscarUsuarios();</code></pre>
+  </article>
+
+  <article id="lang-python" class="topic lang-card reveal">
+    <div class="lang-head"><h3>Python</h3><span class="chip easy">Iniciante-Amigável</span><span class="chip">IA · Dados · Backend</span></div>
+    <p>A linguagem mais popular do mundo. Sintaxe limpa, tipagem dinâmica, ideal para <b>Data Science, IA, automação e backend</b>.</p>
+<pre><code class="lang-python"># Programa completo: análise de notas
+alunos = {
+    "Ana":   [8.5, 9.0, 7.5],
+    "Bruno": [6.0, 5.5, 7.0],
+    "Carla": [9.5, 9.8, 10.0],
+}
+
+# List comprehension + dict comprehension
+medias = {nome: sum(n)/len(n) for nome, n in alunos.items()}
+
+for nome, media in medias.items():
+    status = "Aprovado" if media &gt;= 7 else "Reprovado"
+    print(f"{nome}: {media:.2f} — {status}")
+
+# Função com type hints (Python 3.10+)
+def fatorial(n: int) -&gt; int:
+    return 1 if n &lt;= 1 else n * fatorial(n - 1)
+
+print(fatorial(5))  # 120</code></pre>
+  </article>
+
+  <article id="lang-c" class="topic lang-card reveal">
+    <div class="lang-head"><h3>C / C++</h3><span class="chip hard">Avançado</span><span class="chip">Sistemas · Jogos · Embarcados</span></div>
+    <p>Linguagens de <b>baixo nível</b> com gerenciamento manual de memória. Base de sistemas operacionais, motores de jogo (Unreal) e firmware.</p>
+<pre><code class="lang-cpp">#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+class Personagem {
+public:
+    string nome;
+    int    vida;
+    Personagem(string n, int v) : nome(n), vida(v) {}
+    void atacar(Personagem&amp; alvo, int dano) {
+        alvo.vida -= dano;
+        cout &lt;&lt; nome &lt;&lt; " atacou " &lt;&lt; alvo.nome
+             &lt;&lt; " causando " &lt;&lt; dano &lt;&lt; " de dano.\n";
+    }
+};
+
+int main() {
+    Personagem heroi("Aria", 100), vilao("Sombra", 80);
+    heroi.atacar(vilao, 25);
+    cout &lt;&lt; vilao.nome &lt;&lt; " agora tem " &lt;&lt; vilao.vida &lt;&lt; " HP\n";
+    return 0;
+}</code></pre>
+  </article>
+
+  <article id="lang-cs" class="topic lang-card reveal">
+    <div class="lang-head"><h3>C# (.NET)</h3><span class="chip medium">Intermediário</span><span class="chip">Enterprise · Unity</span></div>
+<pre><code class="lang-cs">using System;
+
+interface IAtacavel { void Atacar(); }
+
+class Guerreiro : IAtacavel {
+    public string Nome { get; set; }
+    public Guerreiro(string nome) =&gt; Nome = nome;
+    public void Atacar() =&gt; Console.WriteLine($"{Nome} desfere um golpe!");
+}
+
+class Program {
+    static void Main() {
+        IAtacavel g = new Guerreiro("Kael");
+        g.Atacar();
+    }
+}</code></pre>
+  </article>
+
+  <article id="lang-java" class="topic lang-card reveal">
+    <div class="lang-head"><h3>Java</h3><span class="chip medium">Intermediário</span><span class="chip">Enterprise · Android</span></div>
+    <p><b>Write Once, Run Anywhere</b>: compila para bytecode que roda na <b>JVM</b>. Base de bancos, Android nativo e Spring Boot.</p>
+<pre><code class="lang-java">public class OlaMundo {
+    public static void main(String[] args) {
+        String[] nomes = {"Ana", "Bruno", "Carla"};
+        for (String nome : nomes) {
+            System.out.println("Olá, " + nome + "!");
+        }
+    }
+}</code></pre>
+  </article>
+
+  <article id="lang-php" class="topic lang-card reveal">
+    <div class="lang-head"><h3>PHP</h3><span class="chip easy">Iniciante</span><span class="chip">Web · Servidor</span></div>
+    <p>Roda no servidor (Apache/Nginx). Base do <b>WordPress</b> (~40% da web) e do Laravel.</p>
+<pre><code class="lang-php">&lt;?php
+$pdo = new PDO('mysql:host=localhost;dbname=loja', 'user', 'pass');
+$stmt = $pdo-&gt;prepare('SELECT * FROM produtos WHERE preco &lt; ?');
+$stmt-&gt;execute([100]);
+foreach ($stmt-&gt;fetchAll() as $p) {
+    echo "{$p['nome']} — R$ {$p['preco']}&lt;br&gt;";
+}
+?&gt;</code></pre>
+  </article>
+
+  <article id="lang-sql" class="topic lang-card reveal">
+    <div class="lang-head"><h3>SQL</h3><span class="chip medium">Intermediário</span><span class="chip">Bancos Relacionais</span></div>
+<pre><code class="lang-sql">-- DDL: cria a estrutura
+CREATE TABLE alunos (
+  id    INT PRIMARY KEY AUTO_INCREMENT,
+  nome  VARCHAR(100) NOT NULL,
+  curso VARCHAR(50)
+);
+
+-- DML: manipula os dados
+INSERT INTO alunos (nome, curso) VALUES ('Ana', 'ADS');
+
+-- JOIN: junta duas tabelas
+SELECT a.nome, c.titulo
+FROM alunos a
+INNER JOIN cursos c ON c.id = a.curso_id
+WHERE c.ativo = TRUE
+ORDER BY a.nome;</code></pre>
+    <p>Normalização (<b>1FN, 2FN, 3FN</b>) evita redundância e mantém a integridade dos dados.</p>
+  </article>
+
+  <article id="lang-outras" class="topic reveal">
+    <h3>4.10 · Panorama de Outras Linguagens</h3>
+    <div class="cards">
+      <div class="card"><h4>Swift</h4><p>iOS/macOS nativos (Apple).</p></div>
+      <div class="card"><h4>Kotlin</h4><p>Android moderno, sucessor de Java.</p></div>
+      <div class="card"><h4>Go</h4><p>Servidores concorrentes ultra-rápidos (Google).</p></div>
+      <div class="card"><h4>Rust</h4><p>Segurança de memória sem Garbage Collector.</p></div>
+      <div class="card"><h4>TypeScript</h4><p>JavaScript com tipagem estática (Microsoft).</p></div>
+    </div>
+  </article>
+</section>
+
+<!-- ==================== MÓDULO 5 ==================== -->
+<section class="module reveal">
+  <div class="module-head">
+    <span class="module-num">Módulo 05</span>
+    <h2>Desenvolvimento Full-Stack Avançado</h2>
+    <p>O conhecimento completo de quem constrói produtos digitais do banco de dados até o pixel na tela.</p>
+  </div>
+
+  <article id="m5-front" class="topic reveal">
+    <h3>5.1 · Front-End Moderno</h3>
+    <p><b>SPA</b> (Single Page Application): a página é carregada uma vez e o JS reescreve o conteúdo dinamicamente. Frameworks dominantes: <b>React, Vue, Angular</b>.</p>
+    <div class="cards">
+      <div class="card"><h4>React</h4><p>Componentes + hooks. Mantido pelo Meta.</p></div>
+      <div class="card"><h4>Vue</h4><p>Curva suave, reatividade elegante.</p></div>
+      <div class="card"><h4>Angular</h4><p>Framework completo, TypeScript nativo.</p></div>
+      <div class="card"><h4>Redux</h4><p>Gerência de estado previsível.</p></div>
+      <div class="card"><h4>SASS/SCSS</h4><p>CSS com variáveis, mixins e aninhamento.</p></div>
+      <div class="card"><h4>Vite / Webpack</h4><p>Empacotadores modernos.</p></div>
+    </div>
+  </article>
+
+  <article id="m5-back" class="topic reveal">
+    <h3>5.2 · Back-End Profundo</h3>
+    <p><b>REST</b>: recursos + verbos HTTP (GET, POST, PUT, DELETE). <b>GraphQL</b>: cliente pede exatamente os campos que quer.</p>
+<pre><code class="lang-js">// API REST com Express (Node.js)
+import express from 'express';
+const app = express();
+app.use(express.json());
+
+app.get('/api/produtos', (req, res) =&gt; {
+  res.json([{ id: 1, nome: 'Notebook', preco: 4200 }]);
+});
+
+app.post('/api/login', (req, res) =&gt; {
+  const { user, pass } = req.body;
+  // ⚠️ Hash com Bcrypt antes de comparar!
+  res.json({ token: 'jwt.exemplo.aqui' });
+});
+
+app.listen(3000, () =&gt; console.log('API on :3000'));</code></pre>
+    <p>Segurança: <b>CORS</b> (controla origens), <b>JWT</b> (token assinado), <b>Bcrypt</b> (hash de senhas com salt).</p>
+  </article>
+
+  <article id="m5-db" class="topic reveal">
+    <h3>5.3 · Bancos de Dados na Prática</h3>
+    <table class="pretty">
+      <thead><tr><th>Tipo</th><th>Exemplos</th><th>Quando usar</th></tr></thead>
+      <tbody>
+        <tr><td>Relacional (SQL)</td><td>MySQL, PostgreSQL, SQL Server</td><td>Dados estruturados com relações fortes</td></tr>
+        <tr><td>Documento (NoSQL)</td><td>MongoDB, Firestore</td><td>Dados flexíveis, JSON aninhado</td></tr>
+        <tr><td>Chave-Valor</td><td>Redis</td><td>Cache, sessões, alta velocidade</td></tr>
+        <tr><td>Grafo</td><td>Neo4j</td><td>Redes sociais, recomendações</td></tr>
+      </tbody>
+    </table>
+  </article>
+
+  <article id="m5-git" class="topic reveal">
+    <h3>5.4 · Versionamento — Git e GitHub</h3>
+<pre><code class="lang-bash"># Fluxo básico
+git init
+git add .
+git commit -m "feat: primeira versão"
+git branch -M main
+git remote add origin git@github.com:usuario/repo.git
+git push -u origin main
+
+# Avançado
+git checkout -b feature/login
+git rebase main            # aplica commits no topo
+git stash                  # guarda alterações temporariamente
+git cherry-pick abc1234    # pega um commit específico</code></pre>
+    <p><b>Gitflow</b>: main (produção) · develop (integração) · feature/* · hotfix/*. <b>Pull Requests</b> passam por <b>Code Review</b> antes do merge.</p>
+  </article>
+</section>
+
+<!-- ==================== MÓDULO 6 ==================== -->
+<section class="module reveal">
+  <div class="module-head">
+    <span class="module-num">Módulo 06</span>
+    <h2>Cloud Computing e DevOps</h2>
+    <p>Como sistemas modernos escalam para servir milhões de pessoas ao redor do mundo.</p>
+  </div>
+
+  <article id="m6-arq" class="topic reveal">
+    <h3>6.1 · Arquitetura de Sistemas</h3>
+    <p><b>Monolito</b>: tudo em um único deploy — simples, mas difícil de escalar. <b>Microserviços</b>: dezenas de serviços pequenos independentes — complexo, mas altamente escalável.</p>
+    <p><b>Escalabilidade vertical</b>: máquina maior. <b>Horizontal</b>: mais máquinas em paralelo com <b>load balancer</b>.</p>
+  </article>
+
+  <article id="m6-linux" class="topic reveal">
+    <h3>6.2 · Terminal Linux Essencial</h3>
+<pre><code class="lang-bash">pwd                  # onde estou
+ls -lah              # lista tudo com detalhes
+cd /var/log          # muda de pasta
+mkdir projeto        # cria pasta
+rm -rf pasta         # apaga recursivo (CUIDADO)
+cp origem destino    # copia
+mv velho novo        # move / renomeia
+chmod 755 script.sh  # permissões (rwx r-x r-x)
+chown ana:ana file   # dono
+top                  # processos em tempo real
+ps aux | grep node   # filtra processos
+kill -9 1234         # mata PID
+cat log.txt | grep ERRO &gt; erros.txt  # pipe + redirect</code></pre>
+  </article>
+
+  <article id="m6-cloud" class="topic reveal">
+    <h3>6.3 · Cloud Computing</h3>
+    <div class="cards">
+      <div class="card"><h4>IaaS</h4><p>Infraestrutura (VMs). Ex.: AWS EC2.</p></div>
+      <div class="card"><h4>PaaS</h4><p>Plataforma (app + runtime). Ex.: Heroku, App Engine.</p></div>
+      <div class="card"><h4>SaaS</h4><p>Software pronto. Ex.: Gmail, Notion.</p></div>
+      <div class="card"><h4>AWS</h4><p>EC2 · S3 · RDS · Lambda</p></div>
+      <div class="card"><h4>Google Cloud</h4><p>Compute Engine · BigQuery</p></div>
+      <div class="card"><h4>Azure</h4><p>VMs · AKS · Cosmos DB</p></div>
+    </div>
+  </article>
+
+  <article id="m6-docker" class="topic reveal">
+    <h3>6.4 · Docker, Containers e CI/CD</h3>
+    <p><b>Container</b>: empacota sua app + dependências em uma unidade leve que roda igual em qualquer lugar. Diferente de VM, compartilha o kernel do host.</p>
+<pre><code class="lang-bash"># Dockerfile
+FROM node:20-alpine
+WORKDIR /app
+COPY package*.json ./
+RUN npm ci --production
+COPY . .
+EXPOSE 3000
+CMD ["node", "server.js"]</code></pre>
+<pre><code class="lang-bash"># GitHub Actions — CI/CD
+name: Deploy
+on: [push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm ci
+      - run: npm test
+      - run: npm run build</code></pre>
+  </article>
+</section>
+
+<!-- ==================== MÓDULO 7 ==================== -->
+<section class="module reveal">
+  <div class="module-head">
+    <span class="module-num">Módulo 07</span>
+    <h2>IA, Cybersecurity e Carreira</h2>
+    <p>Os territórios mais quentes da tecnologia — e como você se posiciona para conquistá-los.</p>
+  </div>
+
+  <article id="m7-ia" class="topic reveal">
+    <h3>7.1 · Inteligência Artificial e Machine Learning</h3>
+    <p><b>IA</b> é o campo. <b>Machine Learning</b> é o método (a máquina aprende com dados). <b>Deep Learning</b> é ML com <b>Redes Neurais</b> profundas. <b>LLMs</b> (como o ChatGPT) são redes neurais treinadas em bilhões de textos.</p>
+<pre><code class="lang-python"># Classificação simples com scikit-learn
+from sklearn.datasets   import load_iris
+from sklearn.model_selection import train_test_split
+from sklearn.tree       import DecisionTreeClassifier
+from sklearn.metrics    import accuracy_score
+
+X, y = load_iris(return_X_y=True)
+X_tr, X_te, y_tr, y_te = train_test_split(X, y, test_size=0.2)
+
+modelo = DecisionTreeClassifier()
+modelo.fit(X_tr, y_tr)                    # aprende
+pred = modelo.predict(X_te)               # prediz
+print("Acurácia:", accuracy_score(y_te, pred))</code></pre>
+    <p>Ferramentas: <b>Pandas</b> (dados), <b>NumPy</b> (matrizes), <b>TensorFlow</b> e <b>PyTorch</b> (redes neurais). <b>Generativa</b> cria conteúdo; <b>Preditiva</b> estima o futuro.</p>
+  </article>
+
+  <article id="m7-cyber" class="topic reveal">
+    <h3>7.2 · Cybersecurity Ética (Hacking do Bem)</h3>
+    <p>O <b>Pentester</b> é contratado para invadir sistemas legalmente e reportar vulnerabilidades.</p>
+    <table class="pretty">
+      <thead><tr><th>Ataque</th><th>Descrição</th></tr></thead>
+      <tbody>
+        <tr><td>DDoS</td><td>Sobrecarga por tráfego massivo de bots</td></tr>
+        <tr><td>SQL Injection</td><td>Injetar SQL malicioso em campos de formulário</td></tr>
+        <tr><td>XSS</td><td>Injetar JavaScript em páginas de terceiros</td></tr>
+        <tr><td>Man-in-the-Middle</td><td>Atacante intercepta comunicação entre A e B</td></tr>
+      </tbody>
+    </table>
+    <p><b>Criptografia</b>: <b>Simétrica</b> (AES, mesma chave) · <b>Assimétrica</b> (RSA, chave pública + privada) · <b>Hash</b> (SHA-256, irreversível). Ferramentas: <b>Kali Linux, Wireshark, Metasploit, Burp Suite</b>.</p>
+  </article>
+
+  <article id="m7-carreira" class="topic reveal">
+    <h3>7.3 · Mercado de Trabalho e Carreira</h3>
+    <div class="cards">
+      <div class="card"><h4>Front-End</h4><p>Interfaces (React, Vue).</p></div>
+      <div class="card"><h4>Back-End</h4><p>Servidores, APIs, bancos.</p></div>
+      <div class="card"><h4>Full-Stack</h4><p>Front + Back.</p></div>
+      <div class="card"><h4>Data Engineer</h4><p>Pipelines de dados em escala.</p></div>
+      <div class="card"><h4>Data Scientist</h4><p>Modelos e insights.</p></div>
+      <div class="card"><h4>DevOps</h4><p>Automação, deploy, infra.</p></div>
+      <div class="card"><h4>Security Engineer</h4><p>Blindagem de sistemas.</p></div>
+      <div class="card"><h4>QA Tester</h4><p>Qualidade e automação de testes.</p></div>
+    </div>
+    <p><b>Portfólio</b>: 3 a 5 projetos reais no GitHub com README caprichado, deploy em produção, testes e commits frequentes. <b>Entrevistas técnicas</b> cobram <b>algoritmos e estruturas de dados</b> — pratique em LeetCode, HackerRank e Codewars.</p>
+  </article>
+
+  <div class="final">
+    <h3>🎓 Parabéns!</h3>
+    <p>Você percorreu do "como ligar o computador" até "como treinar uma inteligência artificial". A jornada da tecnologia é infinita — continue construindo, quebrando e aprendendo.</p>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <p>© 2026 Cyber Academy — Edição Definitiva · Feito com ⚡ para quem quer aprender de verdade.</p>
+</footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
