@@ -1,4 +1,4 @@
-# ⚡ Cyber Academy — Do Zero à Inteligência Artificial
+# ⚡  Academy 
 
 Um portal de cursos de informática **absoluto, interativo e visualmente deslumbrante**. Mais do que um site, é uma **enciclopédia digital** que leva o aluno do nível absoluto zero (ligar um computador) até os fundamentos de Inteligência Artificial, passando por lógica de programação, linguagens, desenvolvimento web, DevOps e ciência de dados.
 
